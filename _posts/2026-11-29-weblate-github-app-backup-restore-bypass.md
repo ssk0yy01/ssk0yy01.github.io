@@ -4,15 +4,16 @@ title: "오픈소스 취약점 찾기"
 description: "Weblate 백업 복원 시 GitHub App 저장소 제한을 우회해 다른 저장소로 인증된 강제 푸시가 가능했던 취약점을 분석합니다."
 date: 2026-11-29 16:00:00 +0900
 categories: [bug-bounty]
+compact_text: true
 ---
 
 ### <b>Weblate 백업 복원 시 GitHub App 저장소 제한 우회로 다른 저장소에 인증된 강제 푸시 가능 취약점</b>
 
 ## 목차
 
-간단 요약<br />타겟 선정<br />취약점 분석<br />익스플로잇<br />제보
+[간단 요약](#summary)<br />[타겟 선정](#target-selection)<br />[취약점 분석](#vulnerability-analysis)<br />[익스플로잇](#exploit)<br />[제보](#report)
 
-## 간단 요약
+## 간단 요약 {#summary}
 
 - <b>대상:</b> Weblate 2026.11.2
 - <b>취약점:</b> GHSA-wg7h-5rfx-h5f2
@@ -21,7 +22,7 @@ categories: [bug-bounty]
 - <b>결과:</b> 수정 PR #23172 병합, Private Advisory Closed
 - <b>크레딧:</b> ssk0yy01 Reporter 등록 완료
 
-## 타깃 선정
+## 타깃 선정 {#target-selection}
 
 ### 왜 Weblate를 선택했나
 
@@ -96,7 +97,7 @@ PR #23172는 단순히 한 입력값만 막지 않고 공격 흐름의 여러 �
 
 > <b>선정 결론</b>  Weblate의 GitHub App 연동과 프로젝트 백업 복원은 같은 컴포넌트 설정을 서로 다른 경로로 처리한다. 따라서 정상 경로의 보안 규칙이 백업 경로에서도 동일하게 적용되는지 비교하기 좋은 타깃이었다.
 
-## 취약점 분석
+## 취약점 분석 {#vulnerability-analysis}
 
 ### 1. 보안 불변조건 확인
 
@@ -150,7 +151,7 @@ push URL이 origin.pushurl로 설정
 
 > 같은 [github.com](http://github.com/) 호스트라는 사실과 같은 저장소라는 사실은 다르다. 자격 증명은 host가 아니라 정확한 owner/repository와 묶여야 한다.
 
-## 익스플로잇
+## 익스플로잇 {#exploit}
 
 ### 안전한 2단계 PoC
 
@@ -225,7 +226,7 @@ git push --force origin main:audit-target
 
 따라서 제보서에는 직접 확인한 명령 구성과 조건이 충족될 때 가능한 원격 영향을 구분해서 적었다.
 
-## 제보
+## 제보 {#report}
 
 ### 기존 수정과의 차이
 
