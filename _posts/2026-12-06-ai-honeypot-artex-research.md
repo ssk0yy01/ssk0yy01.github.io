@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "허니팟 최종 제출안"
+title: "AI 허니팟 개발 - (ARTEX는 백업 허니팟에서 어디까지 들어갔을까?)"
 description: "ARTEX가 백업 허니팟을 어떻게 방문하고 탐색하는지 실험한 AI 허니팟 연구 결과를 정리합니다."
 date: 2026-12-06 20:00:00 +0900
 categories: [blog-docs]
 topic: ai
 compact_text: true
 ---
-
-# <b>AI 허니팟 개발 - (</b>ARTEX는 백업 허니팟에서 어디까지 들어갔을까?)
 
 > 관련 글: [AI 허니팟 개발 느낀점](/posts/ai-honeypot-retrospective/)
 
