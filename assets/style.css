@@ -199,6 +199,7 @@ pre { overflow-x: auto; padding: 18px; background: #f0ebe4; border: 1px solid va
 pre code { padding: 0; background: none; }
 .article-body table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
 .article-body td, .article-body th { border-bottom: 1px solid var(--line); padding: 12px; text-align: left; }
+.honeypot-summary-table td:nth-child(2) { white-space: nowrap; }
 .evidence-gallery { margin-top: 38px; }
 .evidence-gallery figure { margin: 20px 0; }
 .evidence-gallery img { display: block; width: 100%; }

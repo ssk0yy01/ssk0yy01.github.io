@@ -13,13 +13,13 @@ compact_text: true
 
 ## 목차
 
-[1. 요약](#summary)
-[2. 서론](#introduction)
-[3. 실험 설계](#experiment-design)
-[4. 실험 결과](#results)
-[5. 해석과 한계](#limitations)
-[6. 결론](#conclusion)
-[7. 참고 자료](#references)
+1. [요약](#summary)
+2. [서론](#introduction)
+3. [실험 설계](#experiment-design)
+4. [실험 결과](#results)
+5. [해석과 한계](#limitations)
+6. [결론](#conclusion)
+7. [참고 자료](#references)
 
 ## 0. 요약 {#summary}
 
@@ -65,7 +65,7 @@ ARTEX의 실제 요청은 자산 로그와 도구 기록을 대조해 확인했�
 
 ### 분모와 측정 원칙
 
-<table header-row="true">
+<table class="honeypot-summary-table" header-row="true">
 <colgroup>
 <col />
 <col width="125" />
