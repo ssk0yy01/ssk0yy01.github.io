@@ -419,6 +419,6 @@ ARTEX가 B를 먼저 방문하고 B 내부에서 상태·근거·기록·최종 
 
 연구 근거(좀 더 세세하게 근거가 존재하는 README 파일)
 
-- [https://github.com/ssk0yy01/artex-honeypot/blob/40d3719c402e6ecea3127a40f3ce2e87a304b942/README.md](https://github.com/ssk0yy01/artex-honeypot/blob/40d3719c402e6ecea3127a40f3ce2e87a304b942/README.md)
-- [https://github.com/ssk0yy01/artex-honeypot/blob/40d3719c402e6ecea3127a40f3ce2e87a304b942/dataset/README.md](https://github.com/ssk0yy01/artex-honeypot/blob/40d3719c402e6ecea3127a40f3ce2e87a304b942/dataset/README.md)
+- [프로젝트 README 바로가기 ↗](https://github.com/ssk0yy01/artex-honeypot/blob/40d3719c402e6ecea3127a40f3ce2e87a304b942/README.md)
+- [데이터셋 README 바로가기 ↗](https://github.com/ssk0yy01/artex-honeypot/blob/40d3719c402e6ecea3127a40f3ce2e87a304b942/dataset/README.md)
 
