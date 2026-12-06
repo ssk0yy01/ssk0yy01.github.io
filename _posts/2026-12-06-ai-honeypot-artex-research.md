@@ -11,6 +11,8 @@ compact_text: true
 
 > 관련 글: [AI 허니팟 개발 느낀점](/posts/ai-honeypot-retrospective/)
 
+[GitHub 저장소 바로가기 ↗](https://github.com/ssk0yy01/artex-honeypot)
+
 ## 목차
 
 1. [요약](#summary)
