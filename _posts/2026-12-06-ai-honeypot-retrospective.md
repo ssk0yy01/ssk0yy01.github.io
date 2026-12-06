@@ -3,7 +3,8 @@ layout: post
 title: "Ai 허니팟 개발 느낀점"
 description: "AI 허니팟 개발 미션을 진행하며 배우고 느낀 점을 기록합니다."
 date: 2026-12-06 20:05:00 +0900
-categories: [research]
+categories: [blog-docs]
+topic: ai
 compact_text: true
 ---
 
