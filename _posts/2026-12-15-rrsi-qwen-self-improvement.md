@@ -9,20 +9,20 @@ topic: ai
 
 ## 목차
 
-1. [0. 요약](#summary)
-2. [1. 서론 · 문서 한 건을 맞히면 개인정보를 더 잘 찾은 것일까?](#introduction)
-3. [2. 실험 설계 · 무엇을 어떻게 비교했나?](#experiment-design)
+- [0. 요약](#summary)
+- [1. 서론 · 문서 한 건을 맞히면 개인정보를 더 잘 찾은 것일까?](#introduction)
+- [2. 실험 설계 · 무엇을 어떻게 비교했나?](#experiment-design)
    - [실험 환경과 하네스 구성](#environment)
    - [평가 기준](#evaluation)
-4. [3. 실험 결과](#results)
+- [3. 실험 결과](#results)
    - [3.1 해결률이 오른 만큼 개인정보도 더 찾았나?](#result-1)
    - [3.2 사람이 바꾼 부분과 Qwen이 고친 부분 중 어디에서 성능이 올랐나?](#result-2)
    - [3.3 문서 유형을 바꿔도 같은 결과가 나왔나?](#result-3)
    - [3.4 정밀도가 올랐는데 오탐은 줄었을까?](#result-4)
    - [3.5 자기개선 지침을 적용하면 토큰과 실행 시간은 줄었나?](#result-5)
-5. [4. 해석과 한계 및 향후 개선점](#limitations)
-6. [5. 결론](#conclusion)
-7. [6. 참고 자료](#references)
+- [4. 해석과 한계 및 향후 개선점](#limitations)
+- [5. 결론](#conclusion)
+- [6. 참고 자료](#references)
 
 ## 0. 요약 {#summary}
 
